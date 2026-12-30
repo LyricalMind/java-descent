@@ -1,2 +1,4 @@
 # Java · Descent
-Mac-versie 0.9.39 voor Apple Silicon, zonder de stem van Willem. Download de drie delen uit Releases naar dezelfde map en open Java-Descent.dmg. Deze testversie is niet door Apple genotariseerd.
+[Speel De laatste sleutel](https://lyricalmind.github.io/java-descent/)
+
+Een korte, interactieve browserdemo met spelbeelden en geluidseffecten uit Java · Descent. Zoek de drie cijfers, open de kist en ontsnap via de trap.
